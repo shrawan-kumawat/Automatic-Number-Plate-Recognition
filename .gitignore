@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs
+outputs/
+runs/
+
+# Large datasets
+datasets/
+
+# Model weights
+*.pt
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test media
+data/images/*
+data/videos/*
+!data/images/.gitkeep
+!data/videos/.gitkeep
