@@ -257,7 +257,7 @@ The system stores every recognized vehicle in an SQLite database.
 
 **Shrawan Kumawat**
 
-Final Year B.Tech – Electronics and Communication Engineering
+B.Tech – Electronics and Communication Engineering
 
 GitHub: https://github.com/<shrawan-kumawat>
 
